@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madina Mansoori - Resume</title>
+    <style>
+        body {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a1a, #2d2d2d, #1a1a1a);
+            color: #fff;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .resume {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #2a2a2a;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            overflow: hidden;
+            border: 1px solid #404040;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #4facfe, #00f2fe, #667eea);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            position: relative;
+        }
+
+        .profile-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin: 0 auto 20px auto;
+            border: 4px solid rgba(255,255,255,0.3);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        .profile-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .name {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .title {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .contact {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #4facfe;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #4facfe;
+            padding-bottom: 5px;
+        }
+
+        .experience-item, .education-item {
+            background: #3a3a3a;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #4facfe;
+            border: 1px solid #505050;
+        }
+
+        .job-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #fff;
+            margin-bottom: 5px;
+        }
+
+        .duration {
+            color: #ccc;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            color: #ddd;
+        }
+
+        .projects {
+            display: grid;
+            gap: 20px;
+        }
+
+        .project {
+            background: #3a3a3a;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            border: 1px solid #505050;
+            transition: all 0.3s ease;
+        }
+
+        .project:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(79, 172, 254, 0.3);
+        }
+
+        .project-title {
+            font-weight: bold;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .project-desc {
+            color: #ccc;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(79, 172, 254, 0.3);
+        }
+
+        .btn:hover {
+            background: linear-gradient(135deg, #00f2fe, #667eea);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(79, 172, 254, 0.5);
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            box-shadow: 0 3px 8px rgba(79, 172, 254, 0.3);
+        }
+
+        .skill:hover {
+            transform: translateY(-2px) scale(1.05);
+            box-shadow: 0 5px 12px rgba(79, 172, 254, 0.5);
+        }
+
+        @media (max-width: 768px) {
+            .resume {
+                margin: 10px;
+            }
+            
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .name {
+                font-size: 2rem;
+            }
+            
+            .contact {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .content {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume">
+        <div class="header">
+            <div class="profile-image">
+                <!-- Islamic Girl with Scarf & Niqab (replace link if needed) -->
+                <img src="Hijaab dpz.jpeg" alt="Profile Image">
+            </div>
+            <h1 class="name">Madina Mansoori</h1>
+            <p class="title">Frontend Developer</p>
+            <div class="contact">
+                <div class="contact-item">
+                    <span>📱</span>
+                    <a href="tel:+923488790724" style="color: white; text-decoration: none;">03488790724</a>
+                </div>
+                <div class="contact-item">
+                    <span>📧</span>
+                    <a href="mailto:hayanaz764@gmail.com" style="color: white; text-decoration: none;">hayanaz764@gmail.com</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">Professional Summary</h2>
+                <div class="experience-item">
+                    <div class="description">
+                        Passionate Frontend Developer with 2 years of hands-on experience in creating modern, responsive web applications. 
+                        Skilled in transforming creative designs into functional, user-friendly websites using cutting-edge technologies. 
+                        Committed to delivering high-quality code and exceptional user experiences for every project.
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Experience</h2>
+                <div class="experience-item">
+                    <div class="job-title">Frontend Developer</div>
+                    <div class="duration">2 Years Experience</div>
+                    <div class="description">
+                        Specialized in creating responsive and interactive web applications using modern frontend technologies. 
+                        Experienced in building user-friendly interfaces and optimizing web performance.
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Projects</h2>
+                <div class="projects">
+                    <div class="project">
+                        <div class="project-title">Dream Travel Website</div>
+                        <div class="project-desc">Beautiful travel booking platform with destination guides and trip planning features</div>
+                        <a href="https://wishkhan.github.io/README/" target="_blank" rel="noopener noreferrer" class="btn">View Project</a>
+                    </div>
+                    
+                    <div class="project">
+                        <div class="project-title">E-commerce Website</div>
+                        <div class="project-desc">Full-featured online shopping platform with cart functionality</div>
+                        <a href="https://wishkhan.github.io/ecommerce-/" target="_blank" rel="noopener noreferrer" class="btn">View Project</a>
+                    </div>
+                    
+                    <div class="project">
+                        <div class="project-title">Chinese Restaurant Website</div>
+                        <div class="project-desc">Restaurant website with menu display and ordering system</div>
+                        <a href="https://wishkhan.github.io/chinese-web/" target="_blank" rel="noopener noreferrer" class="btn">View Project</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Education</h2>
+                <div class="education-item">
+                    <div class="job-title">Diploma in Web Development</div>
+                    <div class="duration">Saylani Mass IT Training Institute</div>
+                    <div class="description">
+                        Comprehensive training in modern web development technologies including HTML, CSS, JavaScript, 
+                        and responsive design principles.
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Skills</h2>
+                <div class="skills">
+                    <span class="skill">HTML5</span>
+                    <span class="skill">CSS3</span>
+                    <span class="skill">JavaScript</span>
+                    <span class="skill">React</span>
+                    <span class="skill">Responsive Design</span>
+                    <span class="skill">Bootstrap</span>
+                    <span class="skill">Git</span>
+                    <span class="skill">Frontend Development</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Languages</h2>
+                <div class="projects">
+                    <div class="project">
+                        <div class="project-title">English</div>
+                        <div class="project-desc">Fluent - Professional working proficiency</div>
+                    </div>
+                    
+                    <div class="project">
+                        <div class="project-title">Urdu</div>
+                        <div class="project-desc">Native - Mother tongue</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+            
+
+        
